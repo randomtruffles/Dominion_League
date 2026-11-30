@@ -5,10 +5,10 @@ var leagueHist = JSON.parse(fs.readFileSync("../league_history.json"));
 var champions = JSON.parse(fs.readFileSync("../champions.json"));
 const excludePlayers = JSON.parse(fs.readFileSync("../exclude_players.json"));
 
-const currentSeason = 77;
+const currentSeason = 78;
 const thresholdForOverallPct = 10;
 const thresholdForTierPct = 3;
-var oddSchemes = {"38":{"D":["C","F"],"E":["E","G"],"F":["G",null]},"40":{"G":["F","I"],"H":["H",null]},"51":{"J":["H",null]}, "62":{"G":["G","I"], "H":["H","J"], "I":["J",null]}};
+var oddSchemes = {"38":{"D":["C","F"],"E":["E","G"],"F":["G",null]},"40":{"G":["F","I"],"H":["H",null]},"51":{"J":["H",null]}, "62":{"G":["G","I"], "H":["H","J"], "I":["J",null]}, "75": {"K":["I", null]}};
 const nondemTiers = {};
 for (let s=1; s<=26; s++) {
 	nondemTiers[String(s)] = ["D","E"];
@@ -25,8 +25,11 @@ for (let s=41; s<=51; s++) {
 for (let s=52; s<=62; s++) {
 	nondemTiers[String(s)] = ["I"];
 }
-for (let s=52; s<=currentSeason; s++) {
+for (let s=63; s<=75; s++) {
 	nondemTiers[String(s)] = ["K"];
+}
+for (let s=76; s<=currentSeason; s++) {
+	nondemTiers[String(s)] = ["J"];
 }
 
 var allTiers = {"A": [], "B": [], "C": [], "D": [], "E": [], "F": [], "G": [], "H": [], "I": [], "J": [], "K": [], "P": []};
