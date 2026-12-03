@@ -270,9 +270,9 @@ Click the "Friend List" tab in the lobby, enter your opponent's username, and cl
 
 #### How do I make a table?
 
-Click the "New Table" tab or the "Create Table" button in the lobby. Once you've created the table, you will usually want to click the "League Match" button to enable the appropriate table settings.
+The easiest way is to click the "League Table" button in the lobby, on the Automatch tab.
 
-<img src="/img/faq/LeagueMatchButton.png" height="400">
+Alternatively, you can click the "New Table" tab or the "Create Table" button in the lobby. Once you've created the table, click the "League Match" button to enable the appropriate table settings.
 
 #### How do I find my opponent's table?
 
@@ -288,10 +288,6 @@ No. All of the cards that you and your opponent have access to will be available
 
 All custom table games, including League games, are unrated.
 
-#### Which cardlists do we play with?
-
-The default is to respect the disliked and banned cardlists, and to use no other special rules (such as "Extra Plunder"). These are also the default settings for a table on Dominion Online. Players can agree to make certain changes to this, such as respecting the liked cardlist. See [table settings](/rules#4.5), [table settings reference](/rules#4.6), and [modifying table settings](/rules#4.7) for more information.
-
 #### What are cardlists?
 
 Everyone gets 3 cardlists, and each one can have up to 5 Kingdom cards and up to 3 landscapes (Allies, Events, Landmarks, Projects, Prophecies, Traits, Ways). Putting things on these lists can change the likelihood they show up in your games:
@@ -301,6 +297,10 @@ Everyone gets 3 cardlists, and each one can have up to 5 Kingdom cards and up to
 * Banned list: these things never show up
 
 If you and your opponent both have the same card or landscape on their lists, the likelihood it shows up is a product of both your preferences. For details on how this works, see the [official cardlist announcement](http://forum.shuffleit.nl/index.php?topic=3552.0).
+
+#### Which cardlists do we play with?
+
+The default is to respect the disliked and banned cardlists, and to use no other special rules (such as "Extra Plunder"). These are also the default settings for a table on Dominion Online. Players can agree to also respect the liked cardlist. See [table settings reference](/rules#4.6), and [modifying table settings](/rules#4.7) for more information.
 
 #### How do I set the cardlists at my table?
 
