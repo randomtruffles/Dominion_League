@@ -431,13 +431,15 @@ The League doesn't run Championship matches for players in other tiers. However,
 
 You can get more information about the Tier Championships from the tournament's [rules](https://docs.google.com/document/d/e/2PACX-1vQLrO2lSUSc0--WsUym8n_db4GrPfm1PWgijVZbrUD6O8a_Xqk6_7kx0q44XlustJr-M00sXxIGB2U1/pub), and see a list of past winners in the tournament's [Hall of Fame](https://docs.google.com/spreadsheets/d/e/2PACX-1vTjX8RFvFhzBmprtZQQ_CQr1omQnF2S1gIb5bBAyQvvqfOgBcBu1dCJtHPtO21Hc6yTvzhIQbdSQAKx/pubhtml?gid=0).
 
-#### How were the numeric values for the [play speed rules](/rules#3.5) chosen?
+#### How were the parameters for the Adaptive timer chosen?
 
-The League collected play speed data across all matches from seasons 67 through 70, and used that data to inform the design of the play speed rules.
+The League started collecting play speed in season 67. That data, as well as numerous rounds of player feedback, has informed the timer parameters.
 
-The median time per decision across the League during that period was 3.33 seconds, while the median player average time per decision was 3.46. These values were both rounded up to 3.5 seconds for simplicity.
+Median time per decision across the League is around 3.3 seconds, while the median player's average time per decision is around 3.45 seconds. The 4 seconds of free decision time means that typical decisions do not eat into a player's clock.
 
-The 45 minute Adjusted Excess Time threshold was chosen in order to minimize the impact of the play speed rules. We believe that the vast majority of League matches are played at a reasonable pace, and only want to speed up the most extreme cases of slow play. A 45 minute Adjusted Excess Time threshold would have triggered play speed warnings for 0.8% of player matches from seasons 67 through 70.
+The highly variable nature of Dominion games means that taking relatively little time to play one game can nonetheless feel slow, while taking a lot of time to play a different game can feel reasonable. Thus, the Adaptive timer ties additional time granted to the number of decisions, so that players have more time in more complex games.
+
+The League moderator team is continuing to monitor play speed data, timeouts, and player feedback in order to consider further improvements to the timer parameters.
 
 ## 7. Miscellaneous
 
