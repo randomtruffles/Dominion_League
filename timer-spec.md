@@ -13,6 +13,7 @@ The League Table setting uses a timer, called "Adaptive" in the Dominion Online 
 - At the end of each turn, a player's timer will increment 4 seconds times the maximum number of decisions they made on any of their 3 previous turns.
    - A player's timer will be set to a minimum of 10 seconds if it would otherwise be below that at this time.
    - A player's timer may not exceed 4 minutes at any time.
+   - For example, if a player made 10, 15, and 8 decisions in their past three turns, they will have 60 seconds (4 seconds * 15 decisions) added to their timer.
 
 - If a player runs out of time, their turn will end automatically.
    - If necessary, the game will resolve certain actions by default, such as declining to exchange any Travellers.
