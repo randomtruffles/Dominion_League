@@ -312,7 +312,7 @@ Most table settings will be handled for you once you enable the "League Match" s
 
 #### Some settings depend on whether my game has expansions. How can I tell?
 
-One of the introductory posts in your division channel lists the subscription status of the players in your division. You can also see your subscription information on the Account tab of the Dominion Online website. If neither player has access to any expansions, the game will be base-only.
+One of the introductory posts in your division channel lists the subscription status of the players in your division. You can also see your subscription information on the Account tab of the Dominion Online website. If neither player has access to any expansions, the game will be base-only (card pool level 1).
 
 #### What do I do if I have connection issues or other technical problems during a game?
 
