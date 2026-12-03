@@ -17,6 +17,6 @@ The League Table setting uses a timer, called "Adaptive" in the Dominion Online 
 
 - If a player runs out of time, their turn will end automatically.
    - If necessary, the game will resolve certain actions by default, such as declining to exchange any Travellers.
-   - Players can manually trigger this using the "Force End Turn" button to preserve time on their clock for future turns. Note that you may need to adjust your personal timer settings (using the gear icon in-game or in the lobby) to see the button.
+   - Players can manually trigger this using the "Force End Turn" button to preserve time on their clock for future turns. By default, the button appears only when your time is low. You can adjust when it appears in the settings (using the gear icon in-game or in the lobby).
 
 - The timer pauses when an undo is requested. This is to allow discussion of the undo should there be any dispute without worrying about running out of time.
