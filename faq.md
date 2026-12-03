@@ -333,7 +333,7 @@ Next, if you're still in the game, make sure you resign the game, rather than ju
 
 Once you're ready to reload the game, create a new table.
 
-If you were using the "League Match" setting, enable it again, then click Resume to continue your match. Note that this will NOT work if you're trying to resume the sixth game of the match - in that case, skip this step.
+Next, enable the League Match setting, then click Resume to continue your match. Note that this will NOT work if you're trying to resume the sixth game of the match - in that case, skip this step.
 
 <img src="/img/faq/ResumeLeagueTable.png" height="125">
 
@@ -341,11 +341,11 @@ Have your opponent join, then click "Load Old Game".
 
 <img src="/img/faq/LoadOldGame.png" height="300">
 
-If you're using the "League Match" setting, select the game id from the buttons. You'll see your selection in the text box.
+If you're not resuming the sixth game, select the game id from the buttons. You'll see your selection in the text box.
 
 <img src="/img/faq/LoadById.png" height="150">
 
-If you aren't using the "League Match" setting, enter the game id in the text box and click "Load From End" to resume the game from where you left off. You should now see a Decision Index that is greater than 0.
+If you're resuming the sixth game, enter the game id in the text box and click "Load From End" to resume the game from where you left off. You should now see a Decision Index that is greater than 0.
 
 <img src="/img/faq/LoadFromEnd.png" height="150">
 
@@ -359,7 +359,7 @@ Now you're ready to play! Both you and your opponent should click "Ready", as yo
 
 #### I find the timer distracting. Can I turn it off?
 
-All League matches should be played using the League timer setting. However, you can change how the timer is displayed in the client using "Timer Options" in the options menu, which is accessible both during a game and in the lobby via the gear icon.
+All League matches are played using the Adaptive timer setting. However, you can change how the timer is displayed in the client using "Timer Options" in the options menu, which is accessible both during a game and in the lobby via the gear icon.
 
 These options include:
 - You can make the timer visible in the player bar, the status bar, both, or neither
@@ -373,7 +373,7 @@ Additionally, you can enable or disable sounds associated with crossing certain 
 
 There are a number of advantages that dominion.games offers over the TGG app for Dominion League play. These include:
 
-- Players can access the site from any device with a web browser
+- Players can access dominion.games from any device with a web browser
 - Games are hosted on a dedicated server, which provides increased security and reliability
 - Spectating games is an important part of the Dominion League community experience
 - In-game chat is important for players and a critical part of the spectator experience
