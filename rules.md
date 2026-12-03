@@ -225,7 +225,7 @@ The following settings are set by default when you create a League Match table o
 
 <a name="4.6.6"></a>4.6.6. "Players can see spectator chat" starts enabled, but is automatically disabled once the match starts.
 
-<a name="4.6.7"></a>4.6.7. "Timer" should be set to "League". This is automatically handled by the "League Match" table setting.
+<a name="4.6.7"></a>4.6.7. "Timer" is set to "Adaptive". See the [timer spec](/timer-spec) for more information.
 
 ### <a name="4.7"></a>4.7. Modifying table settings
 
