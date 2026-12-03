@@ -310,20 +310,6 @@ The "League Match" setting will automatically set starting player for you.
 
 Most table settings will be handled for you once you enable the "League Match" setting. These options will no longer be interactive. See [table settings reference](/rules#4.6) for more information about those settings.
 
-<img src="/img/faq/LeagueTableReady.png" height="400">
-
-In the rare event that you aren't able to use the "League Match" setting, you should uncheck "Players can see spectator chat" so that spectators can discuss the game with each other. They are usually willing to share their insights with you after the game.
-
-<img src="/img/faq/table_settings.PNG" height="300">
-
-This setting can also be changed during a game.
-
-<img src="/img/faq/spec_chat_in_game.PNG" height="300">
-
-You will otherwise use the default settings (see [table settings](/rules#4.5) and [table settings reference](/rules#4.6) for more information), though note that the two landscape slots might not be included by default if your automatch card pool level is set below 10. The image below shows what your table settings should look like.
-
-<img src="/img/faq/OtherSettings.png" height="400">
-
 #### Some settings depend on whether my game has expansions. How can I tell?
 
 One of the introductory posts in your division channel lists the subscription status of the players in your division. You can also see your subscription information on the Account tab of the Dominion Online website. If neither player has access to any expansions, the game will be base-only.
