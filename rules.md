@@ -217,9 +217,9 @@ The following settings are set by default when you create a League Match table o
 
 <a name="4.6.2"></a>4.6.2. For games using expansions and a Card Pool Level of 2 or higher, the "Disliked" and "Banned" options for "Respected Cards" are on. The "Liked" option is off.
 
-<a name="4.6.3"></a>4.6.3. Options for increasing the frequency of recent card releases (e.g. "Extra 2nd Edition" or "Extra Plunder") should be off.
+<a name="4.6.3"></a>4.6.3. Options for increasing the frequency of recent card releases (e.g. "Extra 2nd Edition" or "Extra Plunder") are off.
 
-<a name="4.6.4"></a>4.6.4. "Show VP counter" should be on.
+<a name="4.6.4"></a>4.6.4. "Show VP counter" is on.
 
 <a name="4.6.5"></a>4.6.5. Under "Kingdom Options", no particular cards, landscapes, landscape types, or expansions should be selected or excluded. Colonies and Shelters should be set to random. This will result in a randomly-generated kingdom using all cards that either player has access to, with zero to two landscapes and a maximum of one Way. Note that Allies and Prophecies are not considered landscapes, so this can result in kingdoms with up to two landscapes, plus an Ally if a Liaison is present, and/or a Prophecy if an Omen is present. Note that the two landscape slots might not be included by default if your automatch card pool level is set below 10 (see [4.5.4](#4.5.4)).
 
