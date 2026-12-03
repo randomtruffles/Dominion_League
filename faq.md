@@ -296,7 +296,7 @@ Everyone gets 3 cardlists, and each one can have up to 5 Kingdom cards and up to
 * Disliked list: these things show up half as often
 * Banned list: these things never show up
 
-If you and your opponent both have the same card or landscape on their lists, the likelihood it shows up is a product of both your preferences. For details on how this works, see the [official cardlist announcement](http://forum.shuffleit.nl/index.php?topic=3552.0).
+If you and your opponent both have the same card or landscape on their lists, the likelihood it shows up is a product of both your preferences.
 
 #### Which cardlists do we play with?
 
