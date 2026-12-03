@@ -327,7 +327,7 @@ There are several types of matches ([adjustment](#5.6.3), [play-in](#5.5), and [
 
 <a name="4.16.9"></a>4.16.9. If neither player responds promptly or both respond but cannot arrange the match in the required time, the moderators will randomly choose a winner.
 
-<a name="4.16.10"></a>4.16.10. The "League Match" table setting does not support three-player tiebreaker matches. You will need to set your table settings manually for these matches. Use the table settings reference ([4.6](#4.6)) to ensure you have the correct settings.
+<a name="4.16.10"></a>4.16.10. The "League Match" table setting does not support three-player tiebreaker matches. You will need to set your table settings manually for these matches. Use the table settings reference ([4.6](#4.6)) to ensure you have the correct settings, and set starting player per [4.16.2](#4.16.2).
 
 ## <a name="5"></a>5. Standings
 
