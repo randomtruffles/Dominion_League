@@ -254,13 +254,13 @@ See [play to the best of your ability](/rules#3.4).
 
 #### What can I do if my opponent is playing slowly?
 
-Games in the Dominion League use an in-game timer (see the [timer spec](/timer-spec)) to promote a reasonable pace of play. This timer is meant to allow players to play at a relaxed pace, and you can expect some of your opponents to do so.
+Games in the Dominion League use an in-game timer (see the [timer specification](/timer-spec)) to promote a reasonable pace of play. This timer is meant to allow players to play at a relaxed pace, and you can expect some of your opponents to do so.
 
 If you feel that an opponent is playing excessively slowly, let your moderator know. The League collects data about play speed, and will continue to use that data, as well as player feedback, to consider making changes to the timer's parameters.
 
 #### What is the Adaptive timer setting?
 
-See the [timer spec](/timer-spec).
+See the [timer specification](/timer-spec).
 
 ## 5. Dominion Online (<http://dominion.games>)
 
