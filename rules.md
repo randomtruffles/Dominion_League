@@ -229,7 +229,7 @@ The following settings are set by default when you create a League Match table o
 
 ### <a name="4.7"></a>4.7. Modifying table settings
 
-By mutual agreement, you and your opponent may change the table settings specified in [4.5](#4.5) and [4.6](#4.6) as follows:
+By mutual agreement, you and your opponent may modify the table settings specified in [4.6](#4.6) as follows:
 
 <a name="4.7.1"></a>4.7.1. You may enable the option to increase the frequency of recent card releases (e.g. "Extra 2nd Edition" or "Extra Plunder").
 
