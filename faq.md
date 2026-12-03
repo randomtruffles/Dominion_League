@@ -302,17 +302,13 @@ If you and your opponent both have the same card or landscape on their lists, th
 
 The default is to respect the disliked and banned cardlists, and to use no other special rules (such as "Extra Plunder"). These are also the default settings for a table on Dominion Online. Players can agree to also respect the liked cardlist. See [table settings reference](/rules#4.6), and [modifying table settings](/rules#4.7) for more information.
 
-#### How do I set the cardlists at my table?
-
-You can find the "Respected Cards" setting under "Kingdom Options". The "Respected Cards" setting has one button each for "Liked", "Disliked", and "Banned". By default, "Liked" is off and "Disliked" and "Banned" are on.
-
 #### How do I set the starting player at my table?
 
-You do not need to set starting player if you are using the "League Match" setting. In the rare event that you aren't able to use the "League Match" setting, to have the starting player determined randomly for the first game of a match, check that "Randomized Player Order" in the "Players" box in the upper right is enabled. To set the starting player in subsequent games, turn off "Randomized Player Order". You can change the player order by dragging and dropping, or by using the up and down arrows next to the players' names. Note the username of the player who went first during a game is colored red in the game log and chat box.
+The "League Match" setting will automatically set starting player for you.
 
 #### What other settings should I be aware of?
 
-Usually, most table settings will be handled for you once you enable the "League Match" setting. These options will no longer be interactive.
+Most table settings will be handled for you once you enable the "League Match" setting. These options will no longer be interactive. See [table settings reference](/rules#4.6) for more information about those settings.
 
 <img src="/img/faq/LeagueTableReady.png" height="400">
 
