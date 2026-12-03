@@ -155,17 +155,7 @@ Always play your matches as competitively as possible. Even if your promotion or
 
 ### <a name="3.5"></a>3.5. Play speed
 
-Games in the Dominion League do not enforce play speed using the in-game timer (see [Timers](#4.10) for more information). You are allowed to play at a relaxed pace, but out of consideration for your opponents, the League requires that you maintain a reasonable minimum play speed. This means that you should not regularly exceed your opponent's decision time over the course of a match by an excessive amount. An excessive amount of excess time is considered to be approximately 45 minutes for a six-game match. We evaluate this using a metric that accounts for differences in number of decisions made by each player and the possibility that your opponent is playing unusually quickly.
-
-<a name="3.5.1"></a>3.5.1. Play speed within a match is evaluated via Adjusted Excess Time. Your Adjusted Excess Time is calculated by averaging the number of decisions that you and your opponent made during a match, multiplying the result by your average time per decision, doing the same for your opponent, then subtracting your opponent's value from your value. For example, if you took 5 seconds per decision over 450 decisions, and your opponent took 4 seconds per decision over 550 decisions, the average decision count would be `(450+550)/2 = 500`, your Adjusted Time would be `5s*500 = 2500s`, your opponent's Adjusted Time would be `4s*500 = 2000s`, and your Adjusted Excess Time would be `2500s-2000s = 500s = 8m20s`, i.e. 8 minutes and 20 seconds.
-
-<a name="3.5.2"></a>3.5.2. When calculating Adjusted Excess Time, if your opponent's average time per decision is less than 3.5 seconds, a value of 3.5 seconds (approximately the League median) is used instead. This is meant to avoid flagging players as especially slow merely due to having especially fast opponents.
-
-<a name="3.5.3"></a>3.5.3. You are expected to keep your Adjusted Excess Time under 45 minutes.
-
-<a name="3.5.4"></a>3.5.4. You receive a play speed warning for any match in which your Adjusted Excess Time crosses the threshold established in [3.5.3](#3.5.3).
-
-<a name="3.5.5"></a>3.5.5. If you receive multiple play speed warnings in 2 consecutive seasons, or in 3 out of 5 consecutive seasons, you receive a suspension (see [7.2.3](#7.2.3)).
+Games in the Dominion League use a timer to promote a reasonable pace of play. See [4.10](#4.10).
 
 ### <a name="3.6"></a>3.6. Dominion Online Terms of Service
 
