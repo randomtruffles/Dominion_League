@@ -254,35 +254,13 @@ See [play to the best of your ability](/rules#3.4).
 
 #### What can I do if my opponent is playing slowly?
 
-Games in the Dominion League do not use an in-game timer to enforce play speed (we are currently using the timer to collect data which will be used to inform updates to our play speed policies). Players are allowed to play at a relaxed pace, and you can expect some of your opponents to do so.
+Games in the Dominion League use an in-game timer (see the [timer spec](/timer-spec)) to promote a reasonable pace of play. This timer is meant to allow players to play at a relaxed pace, and you can expect some of your opponents to do so.
 
-However, out of consideration for your everyone's time and patience, the League requires that all players maintain a reasonable minimum pace of play (see [play speed](/rules#3.5)). The League automatically collects play speed data for all matches, and if your opponent fails to meet the minimum pace, they will receive a play speed warning after the match. A player who repeatedly receives these warnings will receive a suspension. We hope that these measures mean that you will very rarely encounter a match where the pace of play is unreasonably slow. During a match, if you feel that your opponent is playing excessively slowly, you can consider politely requesting that they play a bit faster.
+If you feel that an opponent is playing excessively slowly, let your moderator know. The League collects data about play speed, and will continue to use that data, as well as player feedback, to consider making changes to the timer's parameters.
 
-#### Why does the League monitor play speed?
+#### What is the Adaptive timer setting?
 
-Prior to implementing any play speed policies, especially slow opponent play speed was a source of frustration for a significant number of League players, and was cited by a significant number of former players as the reason they stopped playing in the League. In order to address this, the League collected play speed data for seasons 67 through 70, collected survey data on play speed at the start of season 71, and correlated the two data sets to get a picture of what players considered to be too slow.
-
-According to this data, almost all play speed complaints were the result of playing against a handful of the very slowest players. Thus, the League adopted [play speed rules](/rules#3.5) designed to encourage that small group of very slow players to speed up enough that their opponents no longer find it painful to play against them. These rules are meant to have as little impact on the typical League experience as possible, as we believe that the vast majority of League matches are played at speeds that are acceptable to both players.
-
-#### How can I tell whether I'm meeting the play speed requirements?
-
-When your match results data is automatically posted to your division channel, it will include timing data. If your Adjusted Excess Time is consistently below 45 minutes, you are meeting the requirements. Most players are consistently well below this threshold. Note that Adjusted Excess Time values are only displayed if they are positive.
-
-#### What is Adjusted Excess Time? How is it calculated?
-
-See [play speed](/rules#3.5), and in particular, [3.5.1](/rules#3.5.1) and [3.5.2](/rules#3.5.2).
-
-#### The Adjusted Excess Time calculation mentions time per decision. What counts as a decision?
-
-Any time you change the game state by clicking, that's a decision. Changes to the game state that the game automatically resolves for you are not decisions.
-
-#### I've received a play speed warning. What does this mean?
-
-A single play speed warning is not necessarily a cause for alarm, as some players may receive a warning due to an anomalously slow match, without being at significant risk of accruing further warnings. However, it may be an indication that you should try to play faster in the future. This is more likely if the match that triggered the warning was a typical match for you. If you're not sure, we encourage you to reach out to a moderator - we're happy to help you understand the situation, and figure out whether and how you should adjust your play speed.
-
-#### What is the League timer setting?
-
-The League timer setting is similar to Patient. Compared to Patient, it provides 15 additional seconds at the start of your turn, and increases the start of turn minimum time by 30 seconds. The League timer setting may be tweaked going forward based on data and feedback the League collects. Currently, the timer is being used for data collection only, and is not used to enforce play speed.
+See the [timer spec](/timer-spec).
 
 ## 5. Dominion Online (<http://dominion.games>)
 
