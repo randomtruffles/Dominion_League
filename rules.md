@@ -255,7 +255,7 @@ By mutual agreement, you and your opponent may change the table settings specifi
 
 <a name="4.7.2"></a>4.7.2. You may lower the Card Pool Level. If you set the Card Pool Level to 1, and you are not using the "League Match" table setting, you must turn off all options for "Respected Cards" ("Banned", "Disliked", and "Liked").
 
-<a name="4.7.6"></a>4.7.6. For games using expansions and a Card Pool Level of 2 or higher, you may agree to turn on the "Liked" option for "Respected Cards".
+<a name="4.7.3"></a>4.7.3. For games using expansions and a Card Pool Level of 2 or higher, you may agree to turn on the "Liked" option for "Respected Cards".
 
 ### <a name="4.8"></a>4.8. New cards
 
