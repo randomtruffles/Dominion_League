@@ -24,7 +24,7 @@ categories: pinned
 
 ### Playing Matches
 
-* If you're creating the table, use the "League Table" button the Automatch tab, or create a new table and click the "League Match" button.
+* If you're creating the table, use the "League Table" button on the Automatch tab, or create a new table and click the "League Match" button.
 * If your opponent is creating the table, you can find it by adding them to your friend list and then clicking Join next to their name on the Automatch tab. It is also possible to search through the list of tables, but remember that usernames are case-sensitive.
 * If you and your opponent both want to, you can change certain table settings (see [Section 4.7 of the rules](https://dominionleague.org/rules#4.7)).
 * Each match consists of six games.
