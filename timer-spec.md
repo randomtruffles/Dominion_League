@@ -19,6 +19,4 @@ The League Table setting uses a timer, called "Adaptive" in the Dominion Online 
    - If necessary, the game will resolve certain actions by default, such as declining to exchange any Travellers.
    - Players can manually trigger this using the "Force End Turn" button to preserve time on their clock for future turns. Note that you may need to adjust your personal timer settings (using the gear icon in-game or in the lobby) to see the button.
 
-- The timer can be paused by requesting an undo.
-   - This pause is to allow discussion of the undo should there be any dispute without worrying about running out of time.
-   - These pauses can also be used in case of temporary mid-game emergency. You should let your opponent know what is happening and how soon you expect to return.
+- The timer pauses when an undo is requested. This is to allow discussion of the undo should there be any dispute without worrying about running out of time.
