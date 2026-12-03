@@ -308,7 +308,7 @@ The "League Match" setting will automatically set starting player for you.
 
 #### What other settings should I be aware of?
 
-Most table settings will be handled for you once you enable the "League Match" setting. These options will no longer be interactive. See [table settings reference](/rules#4.6) for more information about those settings.
+Most table settings will be handled for you once you enable the "League Match" setting. See [table settings reference](/rules#4.6) for more information about those settings.
 
 #### Some settings depend on whether my game has expansions. How can I tell?
 
