@@ -213,9 +213,9 @@ Games must use the default League Match table settings provided by the [Dominion
 
 The following settings are set by default when you create a League Match table on [Dominion Online](https://dominion.games/). You do not need to set them directly. They are listed here for your information and reference.
 
-<a name="4.6.1"></a>4.6.1. "Allow spectators" should be set to Yes.
+<a name="4.6.1"></a>4.6.1. "Allow spectators" is set to "Yes".
 
-<a name="4.6.2"></a>4.6.2. For games using expansions and a Card Pool Level of 2 or higher, the "Disliked" and "Banned" options for "Respected Cards" should be on. The "Liked" option should be off.
+<a name="4.6.2"></a>4.6.2. For games using expansions and a Card Pool Level of 2 or higher, the "Disliked" and "Banned" options for "Respected Cards" are on. The "Liked" option is off.
 
 <a name="4.6.3"></a>4.6.3. Options for increasing the frequency of recent card releases (e.g. "Extra 2nd Edition" or "Extra Plunder") should be off.
 
