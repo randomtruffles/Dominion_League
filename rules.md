@@ -207,7 +207,7 @@ Each player should go first 3 times in a 6 game match. This is automatically han
 
 ### <a name="4.5"></a>4.5. Table settings
 
-Games should use the default League Match table settings provided by the [Dominion Online](https://dominion.games/) client. Click the "League Match" button to enable these settings. In the rare event that you can't use the League Match settings, you should use the general default table settings, with the following exceptions:
+Games must use the default League Match table settings provided by the [Dominion Online](https://dominion.games/) client. Click the "League Match" button to enable these settings at your table, or use the "League Table" button on the Automatch tab. Games that are not played using the League Match table settings will not be counted toward League standings and must be replayed.
 
 <a name="4.5.1"></a>4.5.1. "Players can see spectator chat" should be off.
 
