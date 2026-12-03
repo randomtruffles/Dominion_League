@@ -155,17 +155,7 @@ Always play your matches as competitively as possible. Even if your promotion or
 
 ### <a name="3.5"></a>3.5. Play speed
 
-Games in the Dominion League do not enforce play speed using the in-game timer (see [Timers](#4.10) for more information). You are allowed to play at a relaxed pace, but out of consideration for your opponents, the League requires that you maintain a reasonable minimum play speed. This means that you should not regularly exceed your opponent's decision time over the course of a match by an excessive amount. An excessive amount of excess time is considered to be approximately 45 minutes for a six-game match. We evaluate this using a metric that accounts for differences in number of decisions made by each player and the possibility that your opponent is playing unusually quickly.
-
-<a name="3.5.1"></a>3.5.1. Play speed within a match is evaluated via Adjusted Excess Time. Your Adjusted Excess Time is calculated by averaging the number of decisions that you and your opponent made during a match, multiplying the result by your average time per decision, doing the same for your opponent, then subtracting your opponent's value from your value. For example, if you took 5 seconds per decision over 450 decisions, and your opponent took 4 seconds per decision over 550 decisions, the average decision count would be `(450+550)/2 = 500`, your Adjusted Time would be `5s*500 = 2500s`, your opponent's Adjusted Time would be `4s*500 = 2000s`, and your Adjusted Excess Time would be `2500s-2000s = 500s = 8m20s`, i.e. 8 minutes and 20 seconds.
-
-<a name="3.5.2"></a>3.5.2. When calculating Adjusted Excess Time, if your opponent's average time per decision is less than 3.5 seconds, a value of 3.5 seconds (approximately the League median) is used instead. This is meant to avoid flagging players as especially slow merely due to having especially fast opponents.
-
-<a name="3.5.3"></a>3.5.3. You are expected to keep your Adjusted Excess Time under 45 minutes.
-
-<a name="3.5.4"></a>3.5.4. You receive a play speed warning for any match in which your Adjusted Excess Time crosses the threshold established in [3.5.3](#3.5.3).
-
-<a name="3.5.5"></a>3.5.5. If you receive multiple play speed warnings in 2 consecutive seasons, or in 3 out of 5 consecutive seasons, you receive a suspension (see [7.2.3](#7.2.3)).
+Games in the Dominion League use a timer to promote a reasonable pace of play. See [4.10](#4.10).
 
 ### <a name="3.6"></a>3.6. Dominion Online Terms of Service
 
@@ -217,45 +207,35 @@ Each player should go first 3 times in a 6 game match. This is automatically han
 
 ### <a name="4.5"></a>4.5. Table settings
 
-Games should use the default League Match table settings provided by the [Dominion Online](https://dominion.games/) client. Click the "League Match" button to enable these settings. In the rare event that you can't use the League Match settings, you should use the general default table settings, with the following exceptions:
-
-<a name="4.5.1"></a>4.5.1. "Players can see spectator chat" should be off.
-
-<a name="4.5.2"></a>4.5.2. The player order should be set per [4.4](#4.4).
-
-<a name="4.5.3"></a>4.5.3. "Timer" should be set to "League".
-
-<a name="4.5.4"></a>4.5.4. "Card Pool Level" should be set to 10, and there should be two landscape slots. (You will only need to change these settings if your automatch card pool settings are different.)
-
-<a name="4.5.5"></a>4.5.5. If neither player has a subscription, the "Disliked" and "Banned" options for "Respected Cards" should be off.
+Games must use the default League Match table settings provided by the [Dominion Online](https://dominion.games/) client. Click the "League Match" button to enable these settings at your table, or use the "League Table" button on the Automatch tab. Games that are not played using the League Match table settings will not be counted toward League standings and must be replayed.
 
 ### <a name="4.6"></a>4.6 Table settings reference
 
-The following settings are set by default when you create a new table on [Dominion Online](https://dominion.games/). Per [4.5](#4.5), you should use these settings. You do not need to set them directly, unless you are unable to use the "League Match" setting, in which case you will need to set [4.6.6](#4.6.6) and [4.6.7](#4.6.7) manually. They are listed here for your information and reference.
+The following settings are set by default when you create a League Match table on [Dominion Online](https://dominion.games/). You do not need to set them directly. They are listed here for your information and reference.
 
-<a name="4.6.1"></a>4.6.1. "Allow spectators" should be set to Yes.
+<a name="4.6.1"></a>4.6.1. "Allow spectators" is set to "Yes".
 
-<a name="4.6.2"></a>4.6.2. For games using expansions and a Card Pool Level of 2 or higher, the "Disliked" and "Banned" options for "Respected Cards" should be on. The "Liked" option should be off.
+<a name="4.6.2"></a>4.6.2. For games using expansions and a Card Pool Level of 2 or higher, the "Disliked" and "Banned" options for "Respected Cards" are on. The "Liked" option is off.
 
-<a name="4.6.3"></a>4.6.3. Options for increasing the frequency of recent card releases (e.g. "Extra 2nd Edition" or "Extra Plunder") should be off.
+<a name="4.6.3"></a>4.6.3. Options for increasing the frequency of recent card releases (e.g. "Extra 2nd Edition" or "Extra Plunder") are off.
 
-<a name="4.6.4"></a>4.6.4. "Show VP counter" should be on.
+<a name="4.6.4"></a>4.6.4. "Show VP counter" is on.
 
-<a name="4.6.5"></a>4.6.5. Under "Kingdom Options", no particular cards, landscapes, landscape types, or expansions should be selected or excluded. Colonies and Shelters should be set to random. This will result in a randomly-generated kingdom using all cards that either player has access to, with zero to two landscapes and a maximum of one Way. Note that Allies and Prophecies are not considered landscapes, so this can result in kingdoms with up to two landscapes, plus an Ally if a Liaison is present, and/or a Prophecy if an Omen is present. Note that the two landscape slots might not be included by default if your automatch card pool level is set below 10 (see [4.5.4](#4.5.4)).
+<a name="4.6.5"></a>4.6.5. Under "Kingdom Options", no particular cards, landscapes, landscape types, or expansions are selected or excluded. Colonies and Shelters are set to "Random". This will result in a randomly-generated kingdom using all cards that either player has access to, with zero to two landscapes and a maximum of one Way. Note that Allies and Prophecies are not considered landscapes, so this can result in kingdoms with up to two landscapes, plus an Ally if a Liaison is present, and/or a Prophecy if an Omen is present.
 
-<a name="4.6.6"></a>4.6.6. "Players can see spectator chat" should be off. This is automatically turned off by the "League Match" table setting once the match starts.
+<a name="4.6.6"></a>4.6.6. "Players can see spectator chat" starts enabled, but is automatically disabled once the match starts.
 
-<a name="4.6.7"></a>4.6.7. "Timer" should be set to "League". This is automatically handled by the "League Match" table setting.
+<a name="4.6.7"></a>4.6.7. "Timer" is set to "Adaptive". See the [timer spec](/timer-spec) for more information.
 
 ### <a name="4.7"></a>4.7. Modifying table settings
 
-By mutual agreement, you and your opponent may change the table settings specified in [4.5](#4.5) and [4.6](#4.6) as follows:
+By mutual agreement, you and your opponent may modify the table settings specified in [4.6](#4.6) as follows:
 
 <a name="4.7.1"></a>4.7.1. You may enable the option to increase the frequency of recent card releases (e.g. "Extra 2nd Edition" or "Extra Plunder").
 
-<a name="4.7.2"></a>4.7.2. You may lower the Card Pool Level. If you set the Card Pool Level to 1, and you are not using the "League Match" table setting, you must turn off all options for "Respected Cards" ("Banned", "Disliked", and "Liked").
+<a name="4.7.2"></a>4.7.2. You may lower the Card Pool Level.
 
-<a name="4.7.6"></a>4.7.6. For games using expansions and a Card Pool Level of 2 or higher, you may agree to turn on the "Liked" option for "Respected Cards".
+<a name="4.7.3"></a>4.7.3. For games using expansions and a Card Pool Level of 2 or higher, you may turn on the "Liked" option for "Respected Cards".
 
 ### <a name="4.8"></a>4.8. New cards
 
@@ -278,11 +258,8 @@ Players may have different opinions on which undos should be allowed, if any.
 <a name="4.9.2"></a>4.9.2. You may choose a different policy regarding which undos you will allow, so long as you announce it to your opponent before the game.
 
 ### <a name="4.10"></a>4.10. Timers
-Games in the Dominion League do not use a timer to enforce play speed. Currently, we are collecting data that will be used to inform changes to the League's timer policy.
 
-<a name="4.10.1"></a>4.10.1. Games should be played using the "League" timer setting. This is included automatically when using the "League Match" table setting.
-
-<a name="4.10.2"></a>4.10.2. The "Make (opponent) Resign?" prompt in [Dominion Online](https://dominion.games/) should only be used to address connection issues and other technical difficulties (see [4.11](#4.11)). It should not be used to enforce speed of play on your opponent.
+All games in the Dominion League must be played using the "League Match" table setting (see [4.5](#4.5)). This includes use of the Adaptive timer (see [4.6.7](#4.6.7)) to promote a reasonable pace of play. See the [timer spec](/timer-spec) for more information.
 
 ### <a name="4.11"></a>4.11. Suspending games
 
@@ -350,7 +327,7 @@ There are several types of matches ([adjustment](#5.6.3), [play-in](#5.5), and [
 
 <a name="4.16.9"></a>4.16.9. If neither player responds promptly or both respond but cannot arrange the match in the required time, the moderators will randomly choose a winner.
 
-<a name="4.16.10"></a>4.16.10. The "League Match" table setting does not support tiebreaker or adjustment matches. Some settings for these matches will need to be set manually per [4.5](#4.5).
+<a name="4.16.10"></a>4.16.10. The "League Match" table setting does not support three-player tiebreaker matches. You will need to set your table settings manually for these matches. Use the table settings reference ([4.6](#4.6)) to ensure you have the correct settings.
 
 ## <a name="5"></a>5. Standings
 
@@ -540,9 +517,7 @@ All suspensions occur, and may be waived, at the discretion of the moderator tea
 
 <a name="7.2.2."></a>7.2.2. The default suspension duration for dropping out of a League season (see [7.1](#7.1)) is 2 seasons. In addition, players who are dropped for being unresponsive must explain their inactivity to a moderator before they may sign up for the League again.
 
-<a name="7.2.3"></a>7.2.3. The default suspension for excessive play speed warnings (see [3.5](#3.5)) is 1 season.
-
-<a name="7.2.4"></a>7.2.4. Other types of misconduct (see [3.7](#3.7) and [6.4.4](#6.4.4)) will be subject to a warning or suspension per discretion of the moderator team.
+<a name="7.2.3"></a>7.2.3. Other types of misconduct (see [3.7](#3.7) and [6.4.4](#6.4.4)) will be subject to a warning or suspension per discretion of the moderator team.
 
 ## <a name="8"></a>8. Moderation
 
