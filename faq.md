@@ -304,7 +304,7 @@ The default is to respect the disliked and banned cardlists, and to use no other
 
 #### How do I set the starting player at my table?
 
-The "League Match" setting will automatically set starting player for you.
+The "League Match" setting will automatically set starting player for you. This will be random for the first game of the match, then alternate player order for the remaining games.
 
 #### What other settings should I be aware of?
 
