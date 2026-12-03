@@ -223,7 +223,7 @@ The following settings are set by default when you create a League Match table o
 
 <a name="4.6.5"></a>4.6.5. Under "Kingdom Options", no particular cards, landscapes, landscape types, or expansions are selected or excluded. Colonies and Shelters are set to "Random". This will result in a randomly-generated kingdom using all cards that either player has access to, with zero to two landscapes and a maximum of one Way. Note that Allies and Prophecies are not considered landscapes, so this can result in kingdoms with up to two landscapes, plus an Ally if a Liaison is present, and/or a Prophecy if an Omen is present.
 
-<a name="4.6.6"></a>4.6.6. "Players can see spectator chat" should be off. This is automatically turned off by the "League Match" table setting once the match starts.
+<a name="4.6.6"></a>4.6.6. "Players can see spectator chat" starts enabled, but is automatically disabled once the match starts.
 
 <a name="4.6.7"></a>4.6.7. "Timer" should be set to "League". This is automatically handled by the "League Match" table setting.
 
