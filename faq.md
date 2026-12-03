@@ -318,6 +318,12 @@ One of the introductory posts in your division channel lists the subscription st
 
 See [suspending games](/rules#4.11).
 
+#### How do I resume a partially completed match?
+
+Create a table using the League Match setting (see [How do I make a table?](/faq#how-do-i-make-a-table)). If you have a match in progress, this will trigger a prompt to resume the match. Select Resume to continue the match. The League Match setting will handle continuing from where you left off, including player order.
+
+<img src="/img/faq/ResumeLeagueTable.png" height="125">
+
 #### How do I reload a suspended game?
 
 First, make sure you have the game id. If you're still in the game, you can find the game id at the top of both the game log and the game chat.
