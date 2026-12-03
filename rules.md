@@ -225,7 +225,7 @@ The following settings are set by default when you create a League Match table o
 
 <a name="4.6.6"></a>4.6.6. "Players can see spectator chat" starts enabled, but is automatically disabled once the match starts.
 
-<a name="4.6.7"></a>4.6.7. "Timer" is set to "Adaptive". See the [timer spec](/timer-spec) for more information.
+<a name="4.6.7"></a>4.6.7. "Timer" is set to "Adaptive". See the [timer specification](/timer-spec) for more information.
 
 ### <a name="4.7"></a>4.7. Modifying table settings
 
@@ -259,7 +259,7 @@ Players may have different opinions on which undos should be allowed, if any.
 
 ### <a name="4.10"></a>4.10. Timers
 
-All games in the Dominion League must be played using the "League Match" table setting (see [4.5](#4.5)). This includes use of the Adaptive timer (see [4.6.7](#4.6.7)) to promote a reasonable pace of play. See the [timer spec](/timer-spec) for more information.
+All games in the Dominion League must be played using the "League Match" table setting (see [4.5](#4.5)). This includes use of the Adaptive timer (see [4.6.7](#4.6.7)) to promote a reasonable pace of play. See the [timer specification](/timer-spec) for more information.
 
 ### <a name="4.11"></a>4.11. Suspending games
 
