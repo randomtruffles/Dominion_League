@@ -2,10 +2,6 @@
 #- name: truffles
 #  discord: truffles#1234
 #  image: truffles_picture_png_file_prefix
-- name: alibby1152
-  discord: alibby1152#4103
-  image: alibby
-  chair: Setup
 - name: Cave-o-Sapien
   discord: Cave-o-Sapien#6830
   image: cave
@@ -67,4 +63,4 @@
 - name: tracer
   discord: tracer#2575
   image: tracer
-  chair: Admin, Website
+  chair: Admin, Setup, Website
