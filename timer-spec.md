@@ -1,7 +1,7 @@
 ---
 title: League Timer Specification
 layout: rules_faq
-date: 2026-12-03
+date: 2026-12-06
 ---
 The League Table setting uses a timer, called "Adaptive" in the Dominion Online client, to promote a reasonable pace of play. Currently, it has the following specification:
 
