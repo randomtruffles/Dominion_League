@@ -2,7 +2,7 @@
 title: Dominion League FAQ
 subtitle: Frequently Asked Questions for the <a href="about.html">Dominion League</a>
 layout: rules_faq
-date: 2026-06-06
+date: 2026-12-06
 categories: pinned faq
 ---
 #### Contents
