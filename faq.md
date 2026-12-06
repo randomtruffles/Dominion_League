@@ -2,7 +2,7 @@
 title: Dominion League FAQ
 subtitle: Frequently Asked Questions for the <a href="about.html">Dominion League</a>
 layout: rules_faq
-date: 2026-06-06
+date: 2026-12-06
 categories: pinned faq
 ---
 #### Contents
@@ -182,7 +182,7 @@ See [starting player](/rules#4.4).
 
 #### Which cards do we play with?
 
-Per [4.5.4](/rules#4.5.4) and [4.6.5](/rules#4.6.5), the default is to play with all the cards that you and/or your opponent have access to. If you have a subscription, you get to play with all of the expansions you have. If you do not have a subscription, but your opponent does, you may need to learn some new cards.
+Per [4.6.5](/rules#4.6.5), the default is to play with all the cards that you and/or your opponent have access to. If you have a subscription, you get to play with all of the expansions you have. If you do not have a subscription, but your opponent does, you may need to learn some new cards.
 
 #### Can I request an undo? Do I need to grant an undo?
 
@@ -254,35 +254,13 @@ See [play to the best of your ability](/rules#3.4).
 
 #### What can I do if my opponent is playing slowly?
 
-Games in the Dominion League do not use an in-game timer to enforce play speed (we are currently using the timer to collect data which will be used to inform updates to our play speed policies). Players are allowed to play at a relaxed pace, and you can expect some of your opponents to do so.
+Games in the Dominion League use an in-game timer (see the [timer specification](/timer-spec)) to promote a reasonable pace of play. This timer is meant to allow players to play at a relaxed pace, and you can expect some of your opponents to do so.
 
-However, out of consideration for your everyone's time and patience, the League requires that all players maintain a reasonable minimum pace of play (see [play speed](/rules#3.5)). The League automatically collects play speed data for all matches, and if your opponent fails to meet the minimum pace, they will receive a play speed warning after the match. A player who repeatedly receives these warnings will receive a suspension. We hope that these measures mean that you will very rarely encounter a match where the pace of play is unreasonably slow. During a match, if you feel that your opponent is playing excessively slowly, you can consider politely requesting that they play a bit faster.
+If you feel that an opponent is playing excessively slowly, let your moderator know. The League collects data about play speed, and will continue to use that data, as well as player feedback, to consider making changes to the timer's parameters.
 
-#### Why does the League monitor play speed?
+#### What is the Adaptive timer setting?
 
-Prior to implementing any play speed policies, especially slow opponent play speed was a source of frustration for a significant number of League players, and was cited by a significant number of former players as the reason they stopped playing in the League. In order to address this, the League collected play speed data for seasons 67 through 70, collected survey data on play speed at the start of season 71, and correlated the two data sets to get a picture of what players considered to be too slow.
-
-According to this data, almost all play speed complaints were the result of playing against a handful of the very slowest players. Thus, the League adopted [play speed rules](/rules#3.5) designed to encourage that small group of very slow players to speed up enough that their opponents no longer find it painful to play against them. These rules are meant to have as little impact on the typical League experience as possible, as we believe that the vast majority of League matches are played at speeds that are acceptable to both players.
-
-#### How can I tell whether I'm meeting the play speed requirements?
-
-When your match results data is automatically posted to your division channel, it will include timing data. If your Adjusted Excess Time is consistently below 45 minutes, you are meeting the requirements. Most players are consistently well below this threshold. Note that Adjusted Excess Time values are only displayed if they are positive.
-
-#### What is Adjusted Excess Time? How is it calculated?
-
-See [play speed](/rules#3.5), and in particular, [3.5.1](/rules#3.5.1) and [3.5.2](/rules#3.5.2).
-
-#### The Adjusted Excess Time calculation mentions time per decision. What counts as a decision?
-
-Any time you change the game state by clicking, that's a decision. Changes to the game state that the game automatically resolves for you are not decisions.
-
-#### I've received a play speed warning. What does this mean?
-
-A single play speed warning is not necessarily a cause for alarm, as some players may receive a warning due to an anomalously slow match, without being at significant risk of accruing further warnings. However, it may be an indication that you should try to play faster in the future. This is more likely if the match that triggered the warning was a typical match for you. If you're not sure, we encourage you to reach out to a moderator - we're happy to help you understand the situation, and figure out whether and how you should adjust your play speed.
-
-#### What is the League timer setting?
-
-The League timer setting is similar to Patient. Compared to Patient, it provides 15 additional seconds at the start of your turn, and increases the start of turn minimum time by 30 seconds. The League timer setting may be tweaked going forward based on data and feedback the League collects. Currently, the timer is being used for data collection only, and is not used to enforce play speed.
+See the [timer specification](/timer-spec).
 
 ## 5. Dominion Online (<http://dominion.games>)
 
@@ -292,9 +270,9 @@ Click the "Friend List" tab in the lobby, enter your opponent's username, and cl
 
 #### How do I make a table?
 
-Click the "New Table" tab or the "Create Table" button in the lobby. Once you've created the table, you will usually want to click the "League Match" button to enable the appropriate table settings.
+The easiest way is to click the "League Table" button in the lobby, on the Automatch tab.
 
-<img src="/img/faq/LeagueMatchButton.png" height="400">
+Alternatively, you can click the "New Table" tab or the "Create Table" button in the lobby. Once you've created the table, click the "League Match" button to enable the appropriate table settings.
 
 #### How do I find my opponent's table?
 
@@ -310,10 +288,6 @@ No. All of the cards that you and your opponent have access to will be available
 
 All custom table games, including League games, are unrated.
 
-#### Which cardlists do we play with?
-
-The default is to respect the disliked and banned cardlists, and to use no other special rules (such as "Extra Plunder"). These are also the default settings for a table on Dominion Online. Players can agree to make certain changes to this, such as respecting the liked cardlist. See [table settings](/rules#4.5), [table settings reference](/rules#4.6), and [modifying table settings](/rules#4.7) for more information.
-
 #### What are cardlists?
 
 Everyone gets 3 cardlists, and each one can have up to 5 Kingdom cards and up to 3 landscapes (Allies, Events, Landmarks, Projects, Prophecies, Traits, Ways). Putting things on these lists can change the likelihood they show up in your games:
@@ -322,41 +296,33 @@ Everyone gets 3 cardlists, and each one can have up to 5 Kingdom cards and up to
 * Disliked list: these things show up half as often
 * Banned list: these things never show up
 
-If you and your opponent both have the same card or landscape on their lists, the likelihood it shows up is a product of both your preferences. For details on how this works, see the [official cardlist announcement](http://forum.shuffleit.nl/index.php?topic=3552.0).
+If you and your opponent both have the same card or landscape on their lists, the likelihood it shows up is a product of both your preferences.
 
-#### How do I set the cardlists at my table?
+#### Which cardlists do we play with?
 
-You can find the "Respected Cards" setting under "Kingdom Options". The "Respected Cards" setting has one button each for "Liked", "Disliked", and "Banned". By default, "Liked" is off and "Disliked" and "Banned" are on.
+The default is to respect the disliked and banned cardlists, and to use no other special rules (such as "Extra Plunder"). These are also the default settings for a table on Dominion Online. Players can agree to also respect the liked cardlist. See [table settings reference](/rules#4.6), and [modifying table settings](/rules#4.7) for more information.
 
 #### How do I set the starting player at my table?
 
-You do not need to set starting player if you are using the "League Match" setting. In the rare event that you aren't able to use the "League Match" setting, to have the starting player determined randomly for the first game of a match, check that "Randomized Player Order" in the "Players" box in the upper right is enabled. To set the starting player in subsequent games, turn off "Randomized Player Order". You can change the player order by dragging and dropping, or by using the up and down arrows next to the players' names. Note the username of the player who went first during a game is colored red in the game log and chat box.
+The "League Match" setting will automatically set starting player for you. This will be random for the first game of the match, then alternate player order for the remaining games.
 
 #### What other settings should I be aware of?
 
-Usually, most table settings will be handled for you once you enable the "League Match" setting. These options will no longer be interactive.
-
-<img src="/img/faq/LeagueTableReady.png" height="400">
-
-In the rare event that you aren't able to use the "League Match" setting, you should uncheck "Players can see spectator chat" so that spectators can discuss the game with each other. They are usually willing to share their insights with you after the game.
-
-<img src="/img/faq/table_settings.PNG" height="300">
-
-This setting can also be changed during a game.
-
-<img src="/img/faq/spec_chat_in_game.PNG" height="300">
-
-You will otherwise use the default settings (see [table settings](/rules#4.5) and [table settings reference](/rules#4.6) for more information), though note that the two landscape slots might not be included by default if your automatch card pool level is set below 10. The image below shows what your table settings should look like.
-
-<img src="/img/faq/OtherSettings.png" height="400">
+Most table settings will be handled for you once you enable the "League Match" setting. See [table settings reference](/rules#4.6) for more information about those settings.
 
 #### Some settings depend on whether my game has expansions. How can I tell?
 
-One of the introductory posts in your division channel lists the subscription status of the players in your division. You can also see your subscription information on the Account tab of the Dominion Online website. If neither player has access to any expansions, the game will be base-only.
+One of the introductory posts in your division channel lists the subscription status of the players in your division. You can also see your subscription information on the Account tab of the Dominion Online website. If neither player has access to any expansions, the game will be base-only (card pool level 1).
 
 #### What do I do if I have connection issues or other technical problems during a game?
 
 See [suspending games](/rules#4.11).
+
+#### How do I resume a partially completed match?
+
+Create a table using the League Match setting (see [How do I make a table?](/faq#how-do-i-make-a-table)). If you have a match in progress, this will trigger a prompt to resume the match. Select Resume to continue the match. The League Match setting will handle continuing from where you left off, including player order.
+
+<img src="/img/faq/ResumeLeagueTable.png" height="125">
 
 #### How do I reload a suspended game?
 
@@ -373,7 +339,7 @@ Next, if you're still in the game, make sure you resign the game, rather than ju
 
 Once you're ready to reload the game, create a new table.
 
-If you were using the "League Match" setting, enable it again, then click Resume to continue your match. Note that this will NOT work if you're trying to resume the sixth game of the match - in that case, skip this step.
+Next, enable the League Match setting, then click Resume to continue your match. Note that this will NOT work if you're trying to resume the sixth game of the match - in that case, skip this step.
 
 <img src="/img/faq/ResumeLeagueTable.png" height="125">
 
@@ -381,11 +347,11 @@ Have your opponent join, then click "Load Old Game".
 
 <img src="/img/faq/LoadOldGame.png" height="300">
 
-If you're using the "League Match" setting, select the game id from the buttons. You'll see your selection in the text box.
+If you're not resuming the sixth game, select the game id from the buttons. You'll see your selection in the text box.
 
 <img src="/img/faq/LoadById.png" height="150">
 
-If you aren't using the "League Match" setting, enter the game id in the text box and click "Load From End" to resume the game from where you left off. You should now see a Decision Index that is greater than 0.
+If you're resuming the sixth game, enter the game id in the text box and click "Load From End" to resume the game from where you left off. You should now see a Decision Index that is greater than 0.
 
 <img src="/img/faq/LoadFromEnd.png" height="150">
 
@@ -399,7 +365,7 @@ Now you're ready to play! Both you and your opponent should click "Ready", as yo
 
 #### I find the timer distracting. Can I turn it off?
 
-All League matches should be played using the League timer setting. However, you can change how the timer is displayed in the client using "Timer Options" in the options menu, which is accessible both during a game and in the lobby via the gear icon.
+All League matches are played using the Adaptive timer setting. However, you can change how the timer is displayed in the client using "Timer Options" in the options menu, which is accessible both during a game and in the lobby via the gear icon.
 
 These options include:
 - You can make the timer visible in the player bar, the status bar, both, or neither
@@ -413,7 +379,7 @@ Additionally, you can enable or disable sounds associated with crossing certain 
 
 There are a number of advantages that dominion.games offers over the TGG app for Dominion League play. These include:
 
-- Players can access the site from any device with a web browser
+- Players can access dominion.games from any device with a web browser
 - Games are hosted on a dedicated server, which provides increased security and reliability
 - Spectating games is an important part of the Dominion League community experience
 - In-game chat is important for players and a critical part of the spectator experience
@@ -471,13 +437,15 @@ The League doesn't run Championship matches for players in other tiers. However,
 
 You can get more information about the Tier Championships from the tournament's [rules](https://docs.google.com/document/d/e/2PACX-1vQLrO2lSUSc0--WsUym8n_db4GrPfm1PWgijVZbrUD6O8a_Xqk6_7kx0q44XlustJr-M00sXxIGB2U1/pub), and see a list of past winners in the tournament's [Hall of Fame](https://docs.google.com/spreadsheets/d/e/2PACX-1vTjX8RFvFhzBmprtZQQ_CQr1omQnF2S1gIb5bBAyQvvqfOgBcBu1dCJtHPtO21Hc6yTvzhIQbdSQAKx/pubhtml?gid=0).
 
-#### How were the numeric values for the [play speed rules](/rules#3.5) chosen?
+#### How were the parameters for the Adaptive timer chosen?
 
-The League collected play speed data across all matches from seasons 67 through 70, and used that data to inform the design of the play speed rules.
+The League started collecting play speed in season 67. That data, as well as numerous rounds of player feedback, has informed the timer parameters.
 
-The median time per decision across the League during that period was 3.33 seconds, while the median player average time per decision was 3.46. These values were both rounded up to 3.5 seconds for simplicity.
+Median time per decision across the League is around 3.3 seconds, while the median player's average time per decision is around 3.45 seconds. The 4 seconds of free decision time means that typical decisions do not eat into a player's clock.
 
-The 45 minute Adjusted Excess Time threshold was chosen in order to minimize the impact of the play speed rules. We believe that the vast majority of League matches are played at a reasonable pace, and only want to speed up the most extreme cases of slow play. A 45 minute Adjusted Excess Time threshold would have triggered play speed warnings for 0.8% of player matches from seasons 67 through 70.
+The highly variable nature of Dominion games means that taking relatively little time to play one game can nonetheless feel slow, while taking a lot of time to play a different game can feel reasonable. Thus, the Adaptive timer ties additional time granted to the number of decisions, so that players have more time in more complex games.
+
+The League moderator team is continuing to monitor play speed data, timeouts, and player feedback in order to consider further improvements to the timer parameters.
 
 ## 7. Miscellaneous
 
