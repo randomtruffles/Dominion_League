@@ -3,7 +3,7 @@ title: Player Guide
 subtitle: Reminders for New and Returning Players of the <a
   href="about.html">Dominion League</a>
 layout: rules_faq
-date: 2026-06-06
+date: 2026-12-03
 categories: pinned
 ---
 ### Getting Started
@@ -24,11 +24,10 @@ categories: pinned
 
 ### Playing Matches
 
-* Create a new table on dominion.games, or find your opponent's table by adding them to your friend list and then clicking Join next to their name on the Automatch tab. It is also possible to search through the list of tables, but remember that usernames are case-sensitive.
-* If you created the table, in most cases you just need to enable the "League Match" option, and you'll be ready to play. If you are playing an extra/non-standard match (i.e. a tiebreaker), or are unable to use the "League Match" option for any reason, you'll need to tweak a few other settings. See [Section 4.5 of the rules](https://dominionleague.org/rules#4.5) for more information.
-* If you and your opponent both want to, you can change certain other table settings (see [Section 4.7 of the rules](https://dominionleague.org/rules#4.7)).
+* If you're creating the table, use the "League Table" button on the Automatch tab, or create a new table and click the "League Match" button.
+* If your opponent is creating the table, you can find it by adding them to your friend list and then clicking Join next to their name on the Automatch tab. It is also possible to search through the list of tables, but remember that usernames are case-sensitive.
+* If you and your opponent both want to, you can change certain table settings (see [Section 4.7 of the rules](https://dominionleague.org/rules#4.7)).
 * Each match consists of six games.
-* After the first game, if you aren't using the "League Match" option, turn off "Random player order" and set the player order manually each game so that you alternate who goes first.
 * Immediately after you've finished a playing session, report the results using the Results form (pinned in your division channel). Only one player should report the results; typically the winner does this, unless you agree otherwise. Report the games you've just played even if the match is not complete. Later, when you've played the remaining games, only report the new games; the system will add everything together.
 * For answers to questions about playing matches, see [Section 4 of the FAQ](https://dominionleague.org/faq#4-playing-matches).
 
