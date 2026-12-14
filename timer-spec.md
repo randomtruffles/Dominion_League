@@ -5,7 +5,7 @@ date: 2026-12-06
 ---
 The League Table setting uses a timer, called "Adaptive" in the Dominion Online client, to promote a reasonable pace of play. Currently, it has the following specification:
 
-- You start your first turn with 4 minutes on their timer.
+- You start your first turn with 4 minutes on your timer.
 
 - When you are prompted to make a decision, you receive 4 seconds of free decision time to make the decision before your timer is impacted.
    - When you become the active player (for example, at the start of your turn, or during another player's turn), you receive double this free decision time.
