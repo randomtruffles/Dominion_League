@@ -15,7 +15,7 @@
 - name: Earl
   discord: Earl#3402
   image: earl
-  chair: Issues
+  chair: Admin, Issues
 - name: Elegant_chaos
   discord: elegantchaos7546
   image: elegant_chaos
@@ -63,4 +63,4 @@
 - name: tracer
   discord: tracer#2575
   image: tracer
-  chair: Admin, Setup, Website
+  chair: Setup, Website
